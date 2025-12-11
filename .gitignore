@@ -1,0 +1,21 @@
+# custom gitignores here
+
+
+
+# -----------------------------
+# Standard ignored files
+
+# optional
+workspace.xml
+*.code-workspace
+
+# flake profile Dateien
+*.rc
+.direnv
+
+# Programme
+.obsidian
+.idea
+
+# WSL
+*:Zone.Identifier
